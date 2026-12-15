@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://bmw1seriesengines.github.io/-/sitemap.xml
