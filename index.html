@@ -1,1 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMW 1 Series Engines: Petrol &amp; Diesel Guide (2004–Today)</title>
+<meta name="description" content="Every BMW 1 Series engine from the E87 to the F70: petrol, diesel and M Performance units, which are most reliable, known problems and how to choose.">
+<link rel="canonical" href="https://bmw1seriesengines.github.io/-/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BMW 1 Series Engines: Petrol &amp; Diesel Guide">
+<meta property="og:description" content="A clear guide to every engine used in the BMW 1 Series, generation by generation.">
+<meta property="og:url" content="https://bmw1seriesengines.github.io/-/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/2019_BMW_118i_SE_1.5_Front.jpg/1280px-2019_BMW_118i_SE_1.5_Front.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+  function imgFail(i){
+    if(!i.dataset.f){i.dataset.f='1';i.src=i.src.replace(/\/1280px-/,'/640px-');}
+    else{i.style.display='none';}
+  }
+</script>
+<style>
+  :root{
+    --bg:#f7f7f2;
+    --card:#ffffff;
+    --ink:#0d3b2e;
+    --ink-2:#14503f;
+    --text:#2d3a35;
+    --muted:#66736e;
+    --lime:#c6f432;
+    --lime-soft:#eefbd0;
+    --coral:#ff7a59;
+    --line:#e3e6dc;
+    --r:22px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:'Nunito Sans',system-ui,sans-serif;font-size:17.5px;line-height:1.75}
+  img{max-width:100%;display:block}
+  a{color:var(--ink-2);font-weight:700;text-decoration-color:var(--lime);text-decoration-thickness:3px;text-underline-offset:3px}
+  h1,h2,h3{font-family:'Syne',sans-serif;color:var(--ink);line-height:1.1}
+  h2{font-size:clamp(30px,4vw,46px);margin-bottom:16px;letter-spacing:-.5px}
+  h3{font-size:22px;margin:24px 0 8px}
+  p{margin-bottom:16px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+  .narrow{max-width:800px}
 
+  /* Header */
+  .bar{background:var(--ink);color:#cfe2da;font-size:13.5px;text-align:center;padding:8px 14px}
+  .bar b{color:var(--lime)}
+  header{padding:22px 0}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .logo-mark{width:44px;height:44px;border-radius:14px;background:var(--lime);color:var(--ink);font-family:'Syne';font-weight:800;font-size:24px;display:grid;place-items:center}
+  .logo-text{font-family:'Syne';font-weight:800;font-size:23px;color:var(--ink);letter-spacing:-.3px}
+  header nav{display:flex;gap:22px}
+  header nav a{font-weight:600;font-size:15px;color:var(--muted);text-decoration:none}
+  header nav a:hover{color:var(--ink)}
+  @media(max-width:860px){header nav{display:none}}
+
+  /* Bento hero */
+  .bento{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:16px;margin-bottom:30px}
+  @media(max-width:900px){.bento{grid-template-columns:1fr}}
+  .tile{background:var(--card);border-radius:var(--r);padding:34px;border:1px solid var(--line)}
+  .tile.main{background:var(--ink);color:#d7e8e0;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
+  .tile.main h1{color:#fff;font-size:clamp(40px,5.6vw,68px);margin-bottom:20px;letter-spacing:-1px}
+  .tile.main h1 span{color:var(--lime)}
+  .tile.main p{font-size:18.5px;max-width:560px}
+  .pill{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .byline{font-size:14px;color:#9fbfb2;margin-top:26px}
+  .tile.photo{padding:0;overflow:hidden;min-height:260px;background:linear-gradient(135deg,var(--ink),var(--ink-2))}
+  .tile.photo img{width:100%;height:100%;object-fit:cover}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .stat{background:var(--lime);border-radius:var(--r);padding:22px}
+  .stat:nth-child(2){background:var(--card);border:1px solid var(--line)}
+  .stat:nth-child(3){background:var(--coral);color:#fff}
+  .stat b{display:block;font-family:'Syne';font-size:30px;color:var(--ink);line-height:1}
+  .stat:nth-child(3) b{color:#fff}
+  .stat span{font-size:13.5px;font-weight:600}
+  .credit{font-size:12px;color:var(--muted);margin:-18px 0 30px;text-align:right}
+  .credit a,.cap a{font-weight:400;color:var(--muted);text-decoration:underline}
+
+  section{padding:70px 0}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-2);margin-bottom:12px}
+  .eyebrow::before{content:"";width:22px;height:4px;border-radius:2px;background:var(--lime)}
+
+  /* Generation picker */
+  .gens{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+  @media(max-width:900px){.gens{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.gens{grid-template-columns:1fr}}
+  .gen{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.2s;color:var(--text);font-weight:400}
+  .gen:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:0 18px 40px -24px rgba(13,59,46,.5)}
+  .gen .code{font-family:'Syne';font-weight:800;font-size:34px;color:var(--ink)}
+  .gen .yrs{font-size:14px;color:var(--muted);font-weight:600}
+  .gen p{font-size:15px;margin:10px 0 0}
+  .gen .drive{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;background:var(--lime-soft);color:var(--ink-2);padding:3px 10px;border-radius:999px}
+
+  /* Family tree */
+  .tree{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  @media(max-width:860px){.tree{grid-template-columns:1fr}}
+  .branch{border-radius:var(--r);padding:26px;background:var(--card);border:1px solid var(--line)}
+  .branch h3{margin-top:0;display:flex;align-items:center;gap:10px}
+  .cyl{display:flex;gap:5px}
+  .cyl i{width:12px;height:24px;border-radius:6px;background:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chip{font-size:13px;font-weight:700;padding:5px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+  .chip.d{background:#fff1ec;border-color:#ffd6c8;color:#b5432a}
+
+  /* Generation deep dive */
+  .gen-block{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start;margin-bottom:70px}
+  .gen-block.flip{grid-template-columns:1.1fr .9fr}
+  .gen-block.flip figure{order:2}
+  @media(max-width:900px){.gen-block,.gen-block.flip{grid-template-columns:1fr}.gen-block.flip figure{order:0}}
+  .gen-block figure .img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--ink),var(--ink-2))}
+  .gen-block figure img{width:100%;height:100%;object-fit:cover}
+  .cap{font-size:12.5px;color:var(--muted);margin-top:8px}
+  .badge{display:inline-block;font-family:'Syne';font-weight:800;background:var(--ink);color:var(--lime);padding:4px 12px;border-radius:10px;font-size:15px;margin-bottom:12px}
+  .elist{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  @media(max-width:560px){.elist{grid-template-columns:1fr}}
+  .ebox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .ebox h4{font-family:'Syne';font-size:16px;color:var(--ink);margin-bottom:8px;display:flex;justify-content:space-between}
+  .ebox h4 small{font-family:'Nunito Sans';font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .ebox ul{list-style:none;font-size:15px}
+  .ebox li{padding:6px 0;border-bottom:1px dashed var(--line)}
+  .ebox li:last-child{border-bottom:none}
+  .ebox li b{color:var(--ink)}
+
+  /* Picker */
+  .picker{background:var(--ink);color:#d7e8e0;border-radius:28px;padding:44px}
+  .picker h2{color:#fff}
+  .opts{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+  .opts button{font:700 15px 'Nunito Sans';padding:12px 20px;border-radius:999px;border:2px solid rgba(255,255,255,.25);background:transparent;color:#fff;cursor:pointer;transition:.15s}
+  .opts button:hover{border-color:var(--lime)}
+  .opts button.on{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+  .answer{background:rgba(255,255,255,.07);border-radius:18px;padding:24px;min-height:110px}
+  .answer h3{color:var(--lime);margin-top:0}
+  .answer p{margin:0}
+
+  /* Scorecard */
+  .tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-top:24px}
+  table{width:100%;border-collapse:collapse;min-width:680px;font-size:15.5px}
+  th{text-align:left;padding:16px 18px;font-size:12.5px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);border-bottom:2px solid var(--line)}
+  td{padding:15px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  td b{color:var(--ink)}
+  .light{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;white-space:nowrap}
+  .light::before{content:"";width:12px;height:12px;border-radius:50%}
+  .g::before{background:#2bb673}.a::before{background:#f5b301}.r::before{background:#e5484d}
+
+  /* RWD vs FWD */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  @media(max-width:760px){.split{grid-template-columns:1fr}}
+  .side{border-radius:var(--r);padding:28px}
+  .side.rwd{background:var(--lime-soft)}
+  .side.fwd{background:#fff1ec}
+  .side h3{margin-top:0}
+  .side ul{padding-left:20px}
+  .side li{margin-bottom:8px}
+
+  /* Replacement */
+  .note{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--lime);border-radius:14px;padding:22px 26px;margin:22px 0}
+  .note p:last-child{margin:0}
+
+  /* Q&A */
+  .qa{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  @media(max-width:760px){.qa{grid-template-columns:1fr}}
+  .q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+  .q .n{font-family:'Syne';font-weight:800;color:var(--coral);font-size:15px}
+  .q h3{margin:6px 0 8px;font-size:19px}
+  .q p{margin:0;font-size:15.5px}
+
+  /* Quick ref */
+  .ref{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+  @media(max-width:900px){.ref{grid-template-columns:1fr 1fr}}
+  .ref div{background:var(--ink);color:#d7e8e0;border-radius:18px;padding:22px;font-size:15px}
+  .ref b{display:block;font-family:'Syne';color:var(--lime);font-size:18px;margin-bottom:6px}
+
+  footer{border-top:1px solid var(--line);padding:40px 0;font-size:14px;color:var(--muted)}
+  footer .logo{margin-bottom:12px}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Article",
+      "headline":"BMW 1 Series Engines: Petrol and Diesel Guide",
+      "description":"Every BMW 1 Series engine from the E87 to the F70, with reliability notes and buying advice.",
+      "image":"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/2019_BMW_118i_SE_1.5_Front.jpg/1280px-2019_BMW_118i_SE_1.5_Front.jpg",
+      "datePublished":"2026-12-15",
+      "dateModified":"2026-12-15",
+      "author":{"@type":"Organization","name":"BMW 1 Series Engines","url":"https://bmw1seriesengines.github.io/-/"},
+      "publisher":{"@type":"Organization","name":"BMW 1 Series Engines","url":"https://bmw1seriesengines.github.io/-/"},
+      "mainEntityOfPage":"https://bmw1seriesengines.github.io/-/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"What is the most reliable BMW 1 Series engine?","acceptedAnswer":{"@type":"Answer","text":"Modern modular engines such as the B38, B48 and B47 have the best reputations, along with the naturally aspirated N52 six-cylinder in older 125i and 130i models."}},
+        {"@type":"Question","name":"Which BMW 1 Series engines should be avoided?","acceptedAnswer":{"@type":"Answer","text":"Early N47 diesels built before 2011 and the N13 1.6 turbo petrol need the most caution because of timing chain issues. The N54 in the 135i is powerful but needs careful maintenance."}},
+        {"@type":"Question","name":"Is the BMW 1 Series rear-wheel drive?","acceptedAnswer":{"@type":"Answer","text":"The first two generations (E8x and F20/F21) are rear-wheel drive. The F40 and F70 generations are front-wheel drive, with xDrive all-wheel drive on top models."}},
+        {"@type":"Question","name":"Which 1 Series has a six-cylinder engine?","acceptedAnswer":{"@type":"Answer","text":"Six-cylinder engines were offered in the E8x 125i, 128i, 130i, 135i and 1M Coupé, and in the F20/F21 M135i and M140i. Later generations use three- and four-cylinder engines only."}},
+        {"@type":"Question","name":"How do I check which engine my 1 Series has?","acceptedAnswer":{"@type":"Answer","text":"Decode the VIN with a BMW VIN decoder, check the engine code stamped on the block, or look at the vehicle registration document and service records."}},
+        {"@type":"Question","name":"Are 3-cylinder 1 Series engines any good?","acceptedAnswer":{"@type":"Answer","text":"Yes. The B38 petrol and B37 diesel three-cylinders are smooth, economical and generally reliable, making them a sensible choice for everyday driving."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="bar">A plain-English guide to <b>every BMW 1 Series engine</b> from 2004 to today</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="BMW 1 Series Engines home">
+      <span class="logo-mark">1</span>
+      <span class="logo-text">BMW 1 Series Engines</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#generations">Generations</a>
+      <a href="#families">Engine families</a>
+      <a href="#reliability">Reliability</a>
+      <a href="#choose">Choose an engine</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="bento">
+    <div class="tile main">
+      <div>
+        <span class="pill">E87 · F20 · F40 · F70</span>
+        <h1>BMW 1 Series Engines, <span>Made Simple</span></h1>
+        <p>Three, four and six cylinders. Petrol and diesel. Rear-wheel drive and front-wheel drive. Twenty years of BMW's smallest car have produced a surprisingly wide range of engines, and this guide sorts them out generation by generation.</p>
+      </div>
+      <div class="byline">By the BMW 1 Series Engines editorial team · Updated <time datetime="2026-12-01">01 December 2026</time> · 12 min read</div>
+    </div>
+    <div class="tile photo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/2019_BMW_118i_SE_1.5_Front.jpg/1280px-2019_BMW_118i_SE_1.5_Front.jpg" alt="2019 BMW 118i SE F40 hatchback with the 1.5 litre three-cylinder engine" fetchpriority="high" onerror="imgFail(this)">
+    </div>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>Generations</span></div>
+      <div class="stat"><b>1.5–3.0</b><span>Litres</span></div>
+      <div class="stat"><b>3·4·6</b><span>Cylinder layouts</span></div>
+    </div>
+  </div>
+  <p class="credit">Photo: 2019 BMW 118i SE, <a href="https://commons.wikimedia.org/wiki/File:2019_BMW_118i_SE_1.5_Front.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></p>
+</div>
+
+<!-- INTRO -->
+<section style="padding-top:20px">
+  <div class="wrap narrow">
+    <span class="eyebrow">Introduction</span>
+    <h2>Why 1 Series Engines Deserve a Closer Look</h2>
+    <p>When the BMW 1 Series arrived in 2004, it did something no rival in its class dared to do: it sent power to the rear wheels and offered a six-cylinder engine in a car the size of a family hatchback. That made early models genuinely special to drive, and it is why cars like the 130i and 135i still have a loyal following.</p>
+    <p>Later generations took a different path. The third-generation F40 switched to front-wheel drive and smaller, more efficient engines, sharing much of its hardware with MINI and other compact BMWs. The result is a model line where two cars with the same badge, say a "118i", can have completely different engines depending on the year.</p>
+    <p>Understanding which engine sits under the bonnet matters for everything: running costs, reliability, the parts a mechanic needs to order, and the price you should pay for a used example. The sections below break the 1 Series range down in a way that makes those answers easy to find.</p>
+  </div>
+</section>
+
+<!-- GENERATION PICKER -->
+<section id="generations" style="padding-top:20px">
+  <div class="wrap">
+    <span class="eyebrow">Start here</span>
+    <h2>Pick Your Generation</h2>
+    <p class="narrow">Every 1 Series has a model code. Find yours below, then jump straight to the engines it used.</p>
+    <div class="gens">
+      <a class="gen" href="#e8x"><span class="code">E8x</span><br><span class="yrs">2004 – 2013</span><p>E81, E82, E87 and E88: hatchbacks, coupé and convertible.</p><span class="drive">Rear-wheel drive</span></a>
+      <a class="gen" href="#f2x"><span class="code">F20</span><br><span class="yrs">2011 – 2019</span><p>F20 five-door and F21 three-door hatchbacks.</p><span class="drive">Rear-wheel drive</span></a>
+      <a class="gen" href="#f40"><span class="code">F40</span><br><span class="yrs">2019 – 2024</span><p>Five-door only, built on a front-drive platform.</p><span class="drive">Front-wheel drive</span></a>
+      <a class="gen" href="#f70"><span class="code">F70</span><br><span class="yrs">2024 – today</span><p>The latest generation, with mild-hybrid technology.</p><span class="drive">Front-wheel drive</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAMILY TREE -->
+<section id="families" style="padding-top:20px">
+  <div class="wrap">
+    <span class="eyebrow">Engine families</span>
+    <h2>The 1 Series Engine Family Tree</h2>
+    <p class="narrow">The easiest way to understand the range is by cylinder count. Diesel engines are shown in orange.</p>
+    <div class="tree">
+      <div class="branch">
+        <h3><span class="cyl"><i></i><i></i><i></i></span> Three-cylinder</h3>
+        <p style="font-size:15.5px">Compact 1.5-litre engines from BMW's modular family. Smooth, frugal and ideal for town and commuting.</p>
+        <div class="chips"><span class="chip">B38 petrol</span><span class="chip d">B37 diesel</span></div>
+      </div>
+      <div class="branch">
+        <h3><span class="cyl"><i></i><i></i><i></i><i></i></span> Four-cylinder</h3>
+        <p style="font-size:15.5px">The backbone of the range, from 1.6-litre petrols to 2.0-litre turbo diesels and the current M135.</p>
+        <div class="chips"><span class="chip">N45</span><span class="chip">N43 / N46</span><span class="chip">N13</span><span class="chip">N20</span><span class="chip">B48</span><span class="chip d">M47</span><span class="chip d">N47</span><span class="chip d">B47</span></div>
+      </div>
+      <div class="branch">
+        <h3><span class="cyl"><i></i><i></i><i></i><i></i><i></i><i></i></span> Six-cylinder</h3>
+        <p style="font-size:15.5px">The enthusiast's choice: silky inline-sixes in rear-drive 1 Series models up to 2019.</p>
+        <div class="chips"><span class="chip">N52</span><span class="chip">N54</span><span class="chip">N55</span><span class="chip">B58</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEEP DIVES -->
+<section style="padding-top:20px">
+  <div class="wrap">
+
+    <div class="gen-block" id="e8x">
+      <figure>
+        <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/BMW_E87_front_20080719.jpg/1280px-BMW_E87_front_20080719.jpg" alt="BMW 1 Series E87 five-door hatchback, the first generation" loading="lazy" onerror="imgFail(this)"></div>
+        <figcaption class="cap">First-generation BMW 1 Series (E87). Photo: <a href="https://commons.wikimedia.org/wiki/File:BMW_E87_front_20080719.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>.</figcaption>
+      </figure>
+      <div>
+        <span class="badge">E81 · E82 · E87 · E88</span>
+        <h2>First Generation (2004–2013)</h2>
+        <p>The original 1 Series offered the widest spread of engines of any generation. Entry models used naturally aspirated four-cylinder petrols, while the coupé and convertible could be ordered with a twin-turbo six that turned a small BMW into a genuine performance car. Diesels started with the M47 and switched to the N47 from 2007.</p>
+        <div class="elist">
+          <div class="ebox"><h4>Petrol <small>approx. power</small></h4><ul>
+            <li><b>N45 1.6</b> – 116i, ~115–122 PS</li>
+            <li><b>N43 / N46 2.0</b> – 118i, 120i, ~136–170 PS</li>
+            <li><b>N52 3.0</b> – 125i, 130i, ~218–265 PS</li>
+            <li><b>N54 3.0 twin-turbo</b> – 135i, 1M, ~306–340 PS</li>
+            <li><b>N55 3.0 turbo</b> – 135i from 2010, ~306 PS</li>
+          </ul></div>
+          <div class="ebox"><h4>Diesel <small>approx. power</small></h4><ul>
+            <li><b>M47 2.0</b> – 118d, 120d to 2007</li>
+            <li><b>N47 2.0</b> – 116d, 118d, 120d, ~116–177 PS</li>
+            <li><b>N47 twin-turbo</b> – 123d, ~204 PS</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gen-block flip" id="f2x">
+      <figure>
+        <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/BMW_118d_M_Sport_%28F20%29_front.jpg/1280px-BMW_118d_M_Sport_%28F20%29_front.jpg" alt="BMW 118d M Sport F20, second generation 1 Series with a diesel engine" loading="lazy" onerror="imgFail(this)"></div>
+        <figcaption class="cap">BMW 118d M Sport (F20). Photo: <a href="https://commons.wikimedia.org/wiki/File:BMW_118d_M_Sport_(F20)_front.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>.</figcaption>
+      </figure>
+      <div>
+        <span class="badge">F20 · F21</span>
+        <h2>Second Generation (2011–2019)</h2>
+        <p>The F20 moved the whole petrol range to turbocharging. Early cars used the 1.6-litre N13, which was later replaced by the excellent three-cylinder B38 and four-cylinder B48 after the 2015 facelift. At the top, the M135i and later M140i kept the six-cylinder tradition alive and became some of the fastest hot hatches of their time.</p>
+        <div class="elist">
+          <div class="ebox"><h4>Petrol <small>approx. power</small></h4><ul>
+            <li><b>N13 1.6 turbo</b> – 114i, 116i, 118i, ~102–170 PS</li>
+            <li><b>B38 1.5</b> – 116i, 118i, ~109–136 PS</li>
+            <li><b>N20 / B48 2.0</b> – 120i, 125i, ~184–224 PS</li>
+            <li><b>N55 3.0</b> – M135i, ~320–326 PS</li>
+            <li><b>B58 3.0</b> – M140i, ~340 PS</li>
+          </ul></div>
+          <div class="ebox"><h4>Diesel <small>approx. power</small></h4><ul>
+            <li><b>N47 2.0</b> – 116d, 118d, 120d to ~2015</li>
+            <li><b>B37 1.5</b> – 116d, ~116 PS</li>
+            <li><b>B47 2.0</b> – 118d, 120d, 125d, ~150–224 PS</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gen-block" id="f40">
+      <figure>
+        <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/JK_N54B30.jpg/1280px-JK_N54B30.jpg" alt="BMW N54B30 twin-turbo six-cylinder engine used in the 135i and 1M Coupe" loading="lazy" onerror="imgFail(this)"></div>
+        <figcaption class="cap">The N54 twin-turbo six, the engine behind the 135i and 1M Coupé. Photo: <a href="https://commons.wikimedia.org/wiki/File:JK_N54B30.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>.</figcaption>
+      </figure>
+      <div>
+        <span class="badge">F40</span>
+        <h2>Third Generation (2019–2024)</h2>
+        <p>The F40 was a clean break. BMW moved the 1 Series onto a front-wheel-drive platform, which freed up cabin and boot space but meant the six-cylinder engines disappeared. In their place came a tightly focused range of three- and four-cylinder engines, with the M135i xDrive using a heavily upgraded 2.0-litre four and all-wheel drive.</p>
+        <div class="elist">
+          <div class="ebox"><h4>Petrol <small>approx. power</small></h4><ul>
+            <li><b>B38 1.5</b> – 116i, 118i, ~109–140 PS</li>
+            <li><b>B48 2.0</b> – 120i, 128ti, ~178–265 PS</li>
+            <li><b>B48 2.0 (M)</b> – M135i xDrive, ~306 PS</li>
+          </ul></div>
+          <div class="ebox"><h4>Diesel <small>approx. power</small></h4><ul>
+            <li><b>B37 1.5</b> – 116d, ~116 PS</li>
+            <li><b>B47 2.0</b> – 118d, 120d, ~150–190 PS</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gen-block flip" id="f70" style="margin-bottom:0">
+      <figure>
+        <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/BMW_E87_LCI_N47D20.jpg/1280px-BMW_E87_LCI_N47D20.jpg" alt="BMW N47 2.0 diesel engine in the engine bay of a BMW 1 Series E87" loading="lazy" onerror="imgFail(this)"></div>
+        <figcaption class="cap">An N47 diesel in an E87 1 Series. Diesel options have shrunk with every generation. Photo: Gamgee, <a href="https://commons.wikimedia.org/wiki/File:BMW_E87_LCI_N47D20.jpg" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>.</figcaption>
+      </figure>
+      <div>
+        <span class="badge">F70</span>
+        <h2>Fourth Generation (2024–Today)</h2>
+        <p>The current 1 Series builds on the F40's front-drive layout and adds 48-volt mild-hybrid assistance to several engines. The line-up centres on a 1.5-litre three-cylinder for the regular petrol models, a 2.0-litre diesel for high-mileage drivers, and a 2.0-litre four-cylinder with around 300 PS in the range-topping M135 xDrive.</p>
+        <p>Model names also changed with this generation: the "i" has been dropped from petrol badges, so a current "120" is the petrol equivalent of an older 120i. Exact outputs and availability vary by market, so it is always worth checking the specification of a specific car.</p>
+        <div class="elist">
+          <div class="ebox"><h4>Petrol <small>approx. power</small></h4><ul>
+            <li><b>1.5 three-cylinder</b> – 116, 120 (mild hybrid)</li>
+            <li><b>2.0 four-cylinder</b> – M135 xDrive, ~300 PS</li>
+          </ul></div>
+          <div class="ebox"><h4>Diesel <small>approx. power</small></h4><ul>
+            <li><b>2.0 four-cylinder</b> – 118d, 120d (mild hybrid)</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- RWD vs FWD -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Layout</span>
+    <h2>Rear-Drive vs Front-Drive: Why It Matters</h2>
+    <p class="narrow">The switch to front-wheel drive in 2019 changed which engines could fit. The original layout mounted the engine lengthways, with room for a long straight-six. The newer layout mounts it sideways, which only suits shorter three- and four-cylinder engines.</p>
+    <div class="split">
+      <div class="side rwd">
+        <h3>E8x and F20/F21 (rear-wheel drive)</h3>
+        <ul>
+          <li>Engine mounted lengthways (longitudinal)</li>
+          <li>Room for inline-six engines up to 3.0 litres</li>
+          <li>Balanced handling and a sporty feel</li>
+          <li>Less rear legroom and boot space</li>
+        </ul>
+      </div>
+      <div class="side fwd">
+        <h3>F40 and F70 (front-wheel drive)</h3>
+        <ul>
+          <li>Engine mounted sideways (transverse)</li>
+          <li>Three- and four-cylinder engines only</li>
+          <li>More cabin and boot space, lower running costs</li>
+          <li>xDrive all-wheel drive on top models</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RELIABILITY -->
+<section id="reliability">
+  <div class="wrap">
+    <span class="eyebrow">Ownership</span>
+    <h2>Reliability Scorecard</h2>
+    <p class="narrow">This scorecard summarises the general reputation of each main engine among owners and independent specialists. Any engine can be reliable with good maintenance, and any engine can fail when neglected, so the service history of an individual car always matters most.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Engine</th><th>Found in</th><th>Reputation</th><th>Watch out for</th></tr></thead>
+        <tbody>
+          <tr><td><b>N45 / N43 / N46</b></td><td>116i, 118i, 120i (E8x)</td><td><span class="light a">Fair</span></td><td>Ignition coils, injectors, oil consumption on high-mileage cars</td></tr>
+          <tr><td><b>N52</b></td><td>125i, 130i</td><td><span class="light g">Strong</span></td><td>Water pump, thermostat, oil filter housing gasket</td></tr>
+          <tr><td><b>N54</b></td><td>135i, 1M Coupé</td><td><span class="light a">Fair</span></td><td>High-pressure fuel pump, injectors, wastegate rattle, oil leaks</td></tr>
+          <tr><td><b>N55</b></td><td>135i (late), M135i</td><td><span class="light g">Good</span></td><td>Oil leaks, electric water pump, charge pipe</td></tr>
+          <tr><td><b>N13</b></td><td>114i–118i (F20, early)</td><td><span class="light r">Caution</span></td><td>Timing chain wear, fuel pump and carbon build-up</td></tr>
+          <tr><td><b>N47</b></td><td>116d–123d, early F20 diesels</td><td><span class="light r">Caution</span></td><td>Rear-mounted timing chain on early engines, EGR, DPF</td></tr>
+          <tr><td><b>B38 / B37</b></td><td>116i, 118i, 116d</td><td><span class="light g">Strong</span></td><td>Minor coolant and oil leaks with age</td></tr>
+          <tr><td><b>B48 / B47</b></td><td>118d–125d, 120i, 128ti, M135i</td><td><span class="light g">Strong</span></td><td>Water pump, thermostat, DPF on short-trip diesels</td></tr>
+          <tr><td><b>B58</b></td><td>M140i</td><td><span class="light g">Strong</span></td><td>Oil filter housing and coolant leaks at higher mileage</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PICKER -->
+<section id="choose" style="padding-top:20px">
+  <div class="wrap">
+    <div class="picker">
+      <span class="eyebrow" style="color:var(--lime)">Interactive</span>
+      <h2>Which 1 Series Engine Suits You?</h2>
+      <p>Choose what matters most and see a suggested engine to look for.</p>
+      <div class="opts" id="opts">
+        <button data-k="economy">Lowest running costs</button>
+        <button data-k="miles">High motorway mileage</button>
+        <button data-k="fun">Maximum performance</button>
+        <button data-k="classic">Classic rear-drive feel</button>
+        <button data-k="budget">Tight budget</button>
+      </div>
+      <div class="answer" id="answer"><p>Select an option above to see a suggestion.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REPLACEMENT -->
+<section>
+  <div class="wrap narrow">
+    <span class="eyebrow">Repairs</span>
+    <h2>When a 1 Series Engine Needs Replacing</h2>
+    <p>Even well-built engines eventually wear out, and some 1 Series engines have known weak points that can lead to serious damage. A snapped timing chain on an early N47 or N13, a seized bearing after oil starvation, or severe overheating can all leave an engine beyond economical repair.</p>
+    <p>In those situations, a replacement engine is often the most sensible fix, especially on a car with a straight body and a healthy gearbox. Specialist suppliers of <a href="https://bmwengines.uk/1-series">BMW 1 Series Engines</a> can match a used or reconditioned unit to the exact engine code, fuel type and power output of the original, which is essential because similar-looking engines are frequently not interchangeable.</p>
+    <h3>What to check before choosing a replacement</h3>
+    <p>Confirm the engine code from the original block or the VIN, and make sure the replacement matches the gearbox type and drive layout. Ask for the mileage and history of the replacement unit, find out what is included (turbo, injectors, sensors), and check the length and terms of any warranty. For N47 and N13 engines, ask whether the timing chain has been renewed.</p>
+    <div class="note">
+      <p><strong>While the engine is out:</strong> replacing the clutch, rear main seal, engine mounts, water pump and thermostat at the same time costs far less than doing each job separately later.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MAINTENANCE -->
+<section style="padding-top:20px">
+  <div class="wrap narrow">
+    <span class="eyebrow">Care</span>
+    <h2>Keeping a 1 Series Engine Healthy</h2>
+    <h3>Shorter oil change intervals</h3>
+    <p>The onboard service indicator can allow long gaps between oil changes. Many independent BMW specialists prefer an annual change or every 6,000–10,000 miles, especially for turbocharged engines and any engine with a timing chain known to wear.</p>
+    <h3>Use the right oil</h3>
+    <p>Petrol engines typically need oil meeting BMW Longlife-01 or newer approvals, while diesel engines with a particulate filter need low-ash LL-04 oil. Using the wrong specification can shorten the life of the turbo, chain and DPF.</p>
+    <h3>Mind the cooling system</h3>
+    <p>Water pumps and thermostats are common wear items across several engines in the range. Rising temperature readings, coolant smells or warning lights should be investigated straight away.</p>
+    <h3>Drive diesels properly</h3>
+    <p>Diesel 1 Series models used only for short local trips can suffer from blocked particulate filters. A regular longer drive at steady speed helps the filter clean itself.</p>
+  </div>
+</section>
+
+<!-- CODES -->
+<section style="padding-top:20px">
+  <div class="wrap narrow">
+    <span class="eyebrow">Decoding</span>
+    <h2>How to Read a BMW Engine Code</h2>
+    <p>BMW engine codes look cryptic, but they follow a simple pattern that makes it easy to recognise an engine at a glance. Take <b>B48</b> as an example. The first letter shows the engine family: M for older designs, N for the generation introduced in the 2000s, B for today's modular engines, and S for engines developed by BMW M.</p>
+    <p>The first digit shows the number of cylinders: 3 for three cylinders, 4 for four and 5 for six (the 5 is a historical quirk). The second digit marks a change in design, with 7 used for diesel engines and 8 for petrol in the modular family. So a B48 is a modern four-cylinder petrol, a B47 is its diesel sibling, and a B58 is the six-cylinder petrol.</p>
+    <p>Full codes are often longer, such as N47D20 or B38A15. The extra characters show details such as the fuel type or installation direction and the displacement in litres, which is exactly the information a parts supplier or mechanic needs to match the correct engine to a specific car.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2>BMW 1 Series Engines: Questions Answered</h2>
+    <div class="qa">
+      <div class="q"><span class="n">Q1</span><h3>What is the most reliable BMW 1 Series engine?</h3><p>Modern modular engines such as the B38, B48 and B47 have the best reputations, along with the naturally aspirated N52 six-cylinder in older 125i and 130i models.</p></div>
+      <div class="q"><span class="n">Q2</span><h3>Which BMW 1 Series engines should be avoided?</h3><p>Early N47 diesels built before 2011 and the N13 1.6 turbo petrol need the most caution because of timing chain issues. The N54 in the 135i is powerful but needs careful maintenance.</p></div>
+      <div class="q"><span class="n">Q3</span><h3>Is the BMW 1 Series rear-wheel drive?</h3><p>The first two generations (E8x and F20/F21) are rear-wheel drive. The F40 and F70 are front-wheel drive, with xDrive all-wheel drive on top models.</p></div>
+      <div class="q"><span class="n">Q4</span><h3>Which 1 Series has a six-cylinder engine?</h3><p>Six-cylinder engines were offered in the E8x 125i, 128i, 130i, 135i and 1M Coupé, and in the F20/F21 M135i and M140i. Later generations use three- and four-cylinder engines only.</p></div>
+      <div class="q"><span class="n">Q5</span><h3>How do I check which engine my 1 Series has?</h3><p>Decode the VIN with a BMW VIN decoder, check the engine code stamped on the block, or look at the vehicle registration document and service records.</p></div>
+      <div class="q"><span class="n">Q6</span><h3>Are 3-cylinder 1 Series engines any good?</h3><p>Yes. The B38 petrol and B37 diesel three-cylinders are smooth, economical and generally reliable, making them a sensible choice for everyday driving.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK REFERENCE -->
+<section style="padding-top:10px">
+  <div class="wrap">
+    <span class="eyebrow">Quick reference</span>
+    <h2>The Short Version</h2>
+    <div class="ref">
+      <div><b>Best all-rounder</b>B48 petrol or B47 diesel in an F20 or F40</div>
+      <div><b>Most fun</b>M140i (B58) or 135i (N54/N55)</div>
+      <div><b>Cheapest to run</b>B38 petrol or B37 diesel three-cylinder</div>
+      <div><b>Most caution</b>Early N47 diesels and N13 petrols</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="logo-mark">1</span><span class="logo-text">BMW 1 Series Engines</span></a>
+    <p>An independent guide to BMW 1 Series engines. Not affiliated with or endorsed by BMW AG. BMW is a registered trademark of its owner. Power figures are approximate and vary by market and model year. © 2026</p>
+    <p>Image credits: photos from Wikimedia Commons, used under their stated Creative Commons licences, with links in each caption.</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var data={
+      economy:['B38 or B37 three-cylinder','A 116i or 118i with the 1.5-litre B38 petrol, or a 116d with the B37 diesel, offers low fuel use, low tax in many markets and a good reliability record. Look for an F20 from 2015 onwards or any F40.'],
+      miles:['B47 2.0 diesel','A 118d or 120d with the B47 engine is built for long distances, with strong pulling power and excellent motorway economy. It is a safer choice than the older N47.'],
+      fun:['B58 or N55 six-cylinder','The M140i with the B58 is the pick: around 340 PS, rear-wheel drive and a strong reliability record. The M135i (N55) and 135i are close alternatives.'],
+      classic:['N52 naturally aspirated six','A 125i or 130i from the first generation gives a free-revving straight-six and rear-wheel drive without turbo complexity. Check the cooling system history.'],
+      budget:['Late N47 or B38 with full history','Older cars are cheap to buy, but repairs can be costly. A well-documented F20 with a B38 petrol, or a post-2011 N47 diesel with evidence of a timing chain check, keeps risk down.']
+    };
+    var btns=document.querySelectorAll('#opts button'),out=document.getElementById('answer');
+    btns.forEach(function(b){
+      b.addEventListener('click',function(){
+        btns.forEach(function(x){x.classList.remove('on')});
+        b.classList.add('on');
+        var d=data[b.dataset.k];
+        out.innerHTML='<h3>'+d[0]+'</h3><p>'+d[1]+'</p>';
+      });
+    });
+  })();
+</script>
+</body>
+</html>
